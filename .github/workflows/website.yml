@@ -29,19 +29,21 @@ concurrency:
 jobs:
   # Build job
   build:
-    runs-on: ubuntu-24.04 # ubuntu-latest (26.04) is unknown to setup-ruby v1.205.0; Ruby 3.1 is prebuilt for 24.04
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: Setup Ruby
-        uses: ruby/setup-ruby@v1.205.0
+        # @v1 follows the action's releases, so new runner images are known to it.
+        # A pinned old release broke the deploy in 2026-11 when ubuntu-latest moved on.
+        uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.1' # Not needed with a .ruby-version file
+          ruby-version: '3.4' # supported until 2028; 3.1 is end-of-life
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
-          cache-version: 14 # Increment this number if you need to re-download cached gems
+          cache-version: 15 # Increment this number if you need to re-download cached gems
       - name: Setup Pages
         id: pages
-        uses: actions/configure-pages@v3
+        uses: actions/configure-pages@v6
       - name: Build with Jekyll
         # Outputs to the './_site' directory by default
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
@@ -49,7 +51,7 @@ jobs:
           JEKYLL_ENV: production
       - name: Upload artifact
         # Automatically uploads an artifact from the './_site' directory by default
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
 
   # Deployment job
   deploy:
@@ -61,4 +63,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
