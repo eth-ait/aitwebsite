@@ -29,7 +29,7 @@ concurrency:
 jobs:
   # Build job
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # ubuntu-latest (26.04) is unknown to setup-ruby v1.205.0; Ruby 3.1 is prebuilt for 24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v3
