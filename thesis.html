@@ -21,43 +21,12 @@ permalink: /thesis/index.html
       <div class="column column-66">
 
 
-      	If you are interested in doing a Master's, Bachelor's or Semester's project in the AIT Lab please apply using the Sirop platform via the links provided below. Please include your CV in your application.
+        <p>The AIT Lab is no longer active and does not accept applications for new student projects. This page is retained as part of the former lab’s archive.
+          Students interested in a thesis, a student project or a doctorate in the lab’s former research areas need to find a professor at ETH Zurich who is willing to act as their supervisor.</p>
 
-				If you wish to propose your own topic, please contact our members directly.
+        <h2>Archived <em>Student Projects</em></h2>
 
-
-        <h2>Available <em>Theses</em></h2>
-
-        {% for item in site.data.thesis_avail.opportunities %}
-          {% capture extra %}
-
-            Type: 
-            {% for label in item.labels %}
-                {{label.title}}{% unless forloop.last == true %}, {% endunless %}
-            {% endfor %}
-          {% endcapture %}
-          {% capture description %}
-            Supervisors: 
-            {% for label in item.involvedHosts %}
-                {{label.name}}{% unless forloop.last == true %}, {% endunless %}
-            {% endfor %}
-          {% endcapture %}
-          {% capture links %}
-            <a class="card-site button" href="{{ item.url}}" target="_blank">Apply on SIROP</a>
-
-          {% endcapture %}
-          {% include card.html
-            image=item.imageUrl
-            title=item.title
-            description=description
-            extra=extra
-            external_url=item.url
-            links=links
-            type="wide"
-          %}
-        {% endfor %}
-
-        <h2>Taken <em>Theses</em></h2>
+        {% comment %} Frozen copy of the former SiROP feed (_data/thesis_taken.json, images in assets/thesis/); no longer fetched at build time. {% endcomment %}
 
         {% for item in site.data.thesis_taken.opportunities %}
           {% capture extra %}

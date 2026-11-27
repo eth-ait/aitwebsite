@@ -11,27 +11,28 @@ layout: default
     <div class="landing-header-content container">
       <div class="row">
         <div class="column column-60 ">
-          <h2>Research <em>Overview</em></h2>
+          <h2>Research <em>Archive</em></h2>
           <!-- <h1 class="landing-title">{{ site.title | escape }}</h1> -->
     			<img src="assets/images/ait_group_2022.jpg" fetchpriority="high" alt="AIT Lab group photo">
           <div class="landing-about">
-            <p>The AIT lab conducts research at the fore-front of human-centric computer vision. 
-            Our core research interests are algorithms and methods for the spatio-temporal understanding of how humans move within and interact with the physical world. 
-            We develop learning-based algorithms, methods and representations for human- and interaction-centric understanding of our world from videos, images and other sensor data. 
-            Application domains of interest include Augmented and Virtual Reality, Human Robot Interaction and more.
-            Please refer to our <a href="/publications/">publications</a> for more information.
+            <p>The Advanced Interactive Technologies Lab was a research group in the Department of Computer Science at ETH Zurich.
+            The group conducted research in human-centric computer vision, including the understanding of human motion and interaction from videos, images and other sensor data.
             </p>
             <p>
-             The AIT Lab, led by <a href="/people/hilliges" title="Prof. Dr. Otmar Hilliges">Prof. Dr. Otmar Hilliges</a>, 
-             is part of the <a class="a-text-ext" href="http://iis.inf.ethz.ch/" title="Institute for Intelligent Interactive Systems" target="_blank">Institute for Intelligent Interactive Systems (IIS)</a>, 
-             in the <a class="a-text-ext" href="http://www.inf.ethz.ch/" title="Department of Computer Science" target="_blank">Department of Computer Science</a> 
-             at <a class="a-text-ext" href="http://www.ethz.ch/" title="ETH Zurich" target="_blank" style="white-space:nowrap;">ETH Zurich</a>.
-            </p> 
+            <strong><a href="/people/hilliges" title="Prof. em. Dr. Otmar Hilliges">Prof. em. Dr. Otmar Hilliges</a> retired from ETH Zurich at the end of June 2025.</strong>
+            Further information is available in the <a class="a-text-ext" href="https://inf.ethz.ch/news-and-events/spotlights/infk-news-channel/2025/07/professor-otmar-hilliges-steps-down-due-to-illness.html" target="_blank">official announcement by the Department of Computer Science</a>.
+            This website is maintained as an archive of the lab’s research, <a href="/publications/">publications</a> and activities.
+            Students interested in a thesis, a student project or a doctorate in the lab’s former research areas need to find a professor at ETH Zurich who is willing to act as their supervisor.
+            </p>
+            <p>
+            For questions about an individual research project or publication, please contact the first author or the last listed author other than Prof. em. Hilliges.
+            For questions about the <a class="a-text-ext" href="https://volumetric-capture.ait.ethz.ch/" target="_blank">Volumetric Capture Facility</a> at Heinrichstrasse, please contact <a href="/people/jzarate">Dr. Juan Zarate</a> through the facility’s current website.
+            </p>
           </div>
 
         </div>
         <div class="column column-33 column-offset-8">
-          <h2>Latest <em>News</em></h2>
+          <h2>News <em>Archive</em></h2>
           <ul class="news">
           {% assign newsposts = site.news | reverse %}
           {%- for newspost in newsposts limit: 5 -%}
@@ -68,12 +69,6 @@ layout: default
               <a href="https://github.com/eth-ait" target="_blank" title="GitHub">
                   <img src="{{ '/assets/icons/github.svg' | relative_url }}">
               </a>
-              <a href="https://twitter.com/ait_eth" target="_blank" title="Twitter">
-                  <img src="{{ '/assets/icons/twitter.svg' | relative_url }}">
-              </a>
-              <a href="https://eth-ait.medium.com/" target="_blank" title="Medium">
-                  <img src="{{ '/assets/icons/medium.svg' | relative_url }}">
-              </a>
             </div>
           </div>
           
@@ -82,15 +77,5 @@ layout: default
     </div>
   </header>
 
-  
-  <div class="landing-content container">
-   <div class="row">
-      <div class="column">
-        <h2>Latest <em>Projects</em></h2>
-        {% include get-publications.html limit=30 with-sections=true%}
-
-      </div>
-    </div>
-  </div>
 </article>
 

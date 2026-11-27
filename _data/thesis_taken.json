@@ -1,0 +1,325 @@
+{
+  "opportunities": [
+    {
+      "title": "Physics-constrained 3D reconstruction of fluid flows",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Master Thesis"
+        },
+        {
+          "title": "ETH Zurich (ETHZ)"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Tsalicoglou Christina"
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_01.png",
+      "url": "https://sirop.org/app/ac7075c0-0546-4cfd-b856-b07d8e237028"
+    },
+    {
+      "title": "Human Clothing Reconstruction from Single Images",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Lab Practice"
+        },
+        {
+          "title": "Master Thesis"
+        },
+        {
+          "title": "ETH Zurich (ETHZ)"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Ho Hsuan-I"
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_02.png",
+      "url": "https://sirop.org/app/2d360dfa-5067-484e-962d-9e6923402cb7"
+    },
+    {
+      "title": "Behavioral Modeling using Reinforcement Learning on Learned Representations ",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Master Thesis"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Albaba Mert"
+        },
+        {
+          "name": "Gebhardt Christoph, Dr."
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_03.png",
+      "url": "https://sirop.org/app/22787d71-e5ce-4ca0-b652-f63e9f9a2b8c"
+    },
+    {
+      "title": "Human Clothing Reconstruction from 3D Scans",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Master Thesis"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Grigorev Artur"
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_04.png",
+      "url": "https://sirop.org/app/e2937a3d-5112-4cef-835e-a11e84784ee3"
+    },
+    {
+      "title": "3D-consistent Few-shot Ultra High-resolution Face Synthesis",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Internship"
+        },
+        {
+          "title": "Lab Practice"
+        },
+        {
+          "title": "Master Thesis"
+        },
+        {
+          "title": "Student Assistant / HiWi"
+        },
+        {
+          "title": "ETH Zurich (ETHZ)"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Bühler Marcel"
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_05.png",
+      "url": "https://sirop.org/app/daf075d0-2493-4302-94e2-fb96dc223fdb"
+    },
+    {
+      "title": "Image-to-image translation conditioned on the emotional response of viewers",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Master Thesis"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Gebhardt Christoph, Dr."
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_06.png",
+      "url": "https://sirop.org/app/57584c33-66a0-44e7-97d0-b15ede78a81b"
+    },
+    {
+      "title": "3D Avatar from Single Photo",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Master Thesis"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Ho Hsuan-I"
+        },
+        {
+          "name": "Song Jie"
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_07.png",
+      "url": "https://sirop.org/app/3d88d036-7b8f-490f-9557-5544e74689ab"
+    },
+    {
+      "title": "Modeling User Intention in Reinforcement Learning Interface Agents",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Master Thesis"
+        },
+        {
+          "title": "ETH Zurich (ETHZ)"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Albaba Mert"
+        },
+        {
+          "name": "Gebhardt Christoph, Dr."
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_08.png",
+      "url": "https://sirop.org/app/f950d203-df9c-4077-9038-f70371b7cb8d"
+    },
+    {
+      "title": "NEVER: Nearly End-to-end deep learning for Video-based Eye movement Regression",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Master Thesis"
+        },
+        {
+          "title": "CLS Student Project (MPG ETH CLS)"
+        },
+        {
+          "title": "ETH Zurich (ETHZ)"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Zhang Xucong"
+        },
+        {
+          "name": "Wang Xi"
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_09.png",
+      "url": "https://sirop.org/app/88c02e48-9dcb-49d7-95de-c8d7800c69d1"
+    },
+    {
+      "title": "DeepEye: Predicting Gaze Position with Deep Learning of Electroencephalography Data",
+      "labels": [
+        {
+          "title": "Master Thesis"
+        },
+        {
+          "title": "ETH Zurich (ETHZ)"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Kaufmann Manuel"
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_10.png",
+      "url": "https://sirop.org/app/f2837213-06a2-49c3-957a-9b1d84f8cf22"
+    },
+    {
+      "title": "Reinforcement Learning for Climate Change",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Bachelor Thesis"
+        },
+        {
+          "title": "Master Thesis"
+        },
+        {
+          "title": "CLS Student Project (MPG ETH CLS)"
+        },
+        {
+          "title": "ETH Zurich (ETHZ)"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Langerak Thomas"
+        },
+        {
+          "name": "Christen Sammy"
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_11.jpg",
+      "url": "https://sirop.org/app/658fc80d-2e7e-41b0-a228-9e18539b30fc"
+    },
+    {
+      "title": "Semi-supervised hand-object reconstruction from in-the-wild images",
+      "labels": [
+        {
+          "title": "Master Thesis"
+        },
+        {
+          "title": "CLS Student Project (MPG ETH CLS)"
+        },
+        {
+          "title": "ETH Zurich (ETHZ)"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Kocabas Muhammed"
+        },
+        {
+          "name": "Fan Zicong"
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_12.png",
+      "url": "https://sirop.org/app/dc567ac6-3208-499a-9bd7-120fbe9d7131"
+    },
+    {
+      "title": "Synthesis and Animation of 4D Full Head Avatars",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Master Thesis"
+        },
+        {
+          "title": "ETH Zurich (ETHZ)"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Bühler Marcel"
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_13.png",
+      "url": "https://sirop.org/app/9ca201c8-94ec-47c6-8681-5bd67f501e11"
+    },
+    {
+      "title": "Multi-Agent Reinforcement Learning for Handshakes",
+      "labels": [
+        {
+          "title": "Semester Project"
+        },
+        {
+          "title": "Master Thesis"
+        },
+        {
+          "title": "CLS Student Project (MPG ETH CLS)"
+        },
+        {
+          "title": "ETH Zurich (ETHZ)"
+        }
+      ],
+      "involvedHosts": [
+        {
+          "name": "Stevsic Stefan"
+        }
+      ],
+      "imageUrl": "/assets/thesis/thesis_taken_14.jpg",
+      "url": "https://sirop.org/app/841b42d0-80ae-4642-a8aa-03190a60cf0b"
+    }
+  ]
+}
