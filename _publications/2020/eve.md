@@ -166,6 +166,6 @@ Please refer to the <a href="https://files.ait.ethz.ch/projects/EVE/EVE%20datase
 <h3>Downloads</h3>
 <ul class="linklist">
     <li class="a-zip">The EVE Dataset is available on request. Please fill in <a href="https://docs.google.com/forms/d/e/1FAIpQLSfZtMVpNbWV9yHX5toXVzVpDpOENy-SB7XfMIx5V6u7sITuNg/viewform?usp=sf_link" target="_blank">this Google Form</a> to gain access to the dataset.</li>
-    <li class="a-ext"><a title="Leaderboard"><a href="https://codalab.lisn.upsaclay.fr/competitions/11397">Public Leaderboard</a>. Detailed instructions on how to produce predictions for the leaderboard is provided on our Codalab page. Paper authors should use this platform for reporting performance on the public portion of the EVE test set.</a></li>
+    <li class="a-ext"><a title="Leaderboard"><a href="https://www.codabench.org/competitions/14228">Public Leaderboard</a>. Detailed instructions on how to produce predictions for the leaderboard is provided on our Codabench page. Paper authors should use this platform for reporting performance on the public portion of the EVE test set.</a></li>
 
 </ul>
